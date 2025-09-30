@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="0">
+    <!-- إنشاء وسوم تحليلية افتراضية قابلة للتعديل لاحقًا -->
+
+    <!-- Program -->
+    <record id="atag_program_general" model="account.analytic.tag">
+        <field name="name">Program: عام</field>
+    </record>
+
+    <!-- Project -->
+    <record id="atag_project_general" model="account.analytic.tag">
+        <field name="name">Project: عام</field>
+    </record>
+
+    <!-- Funding Source -->
+    <record id="atag_funding_unrestricted" model="account.analytic.tag">
+        <field name="name">Funding: غير مقيد</field>
+    </record>
+    <record id="atag_funding_restricted" model="account.analytic.tag">
+        <field name="name">Funding: مقيد</field>
+    </record>
+
+    <!-- Restriction -->
+    <record id="atag_restriction_unrestricted" model="account.analytic.tag">
+        <field name="name">Restriction: بدون قيود</field>
+    </record>
+    <record id="atag_restriction_restricted" model="account.analytic.tag">
+        <field name="name">Restriction: بقيود</field>
+    </record>
+    <record id="atag_restriction_endowment" model="account.analytic.tag">
+        <field name="name">Restriction: وقف</field>
+    </record>
+
+    <!-- Cost Center (اختياري) -->
+    <record id="atag_cost_center_main" model="account.analytic.tag">
+        <field name="name">Cost Center: رئيسي</field>
+    </record>
+</odoo>

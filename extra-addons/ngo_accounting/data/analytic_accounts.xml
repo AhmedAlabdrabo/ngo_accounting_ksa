@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="0">
+    <!-- Program accounts -->
+    <record id="aa_program_general" model="account.analytic.account">
+        <field name="name">Program: عام</field>
+        <field name="plan_id" ref="ngo_accounting.plan_program"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- Project accounts -->
+    <record id="aa_project_general" model="account.analytic.account">
+        <field name="name">Project: عام</field>
+        <field name="plan_id" ref="ngo_accounting.plan_project"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- Funding accounts -->
+    <record id="aa_funding_unrestricted" model="account.analytic.account">
+        <field name="name">Funding: غير مقيد</field>
+        <field name="plan_id" ref="ngo_accounting.plan_funding"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="aa_funding_restricted" model="account.analytic.account">
+        <field name="name">Funding: مقيد</field>
+        <field name="plan_id" ref="ngo_accounting.plan_funding"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- Restriction accounts -->
+    <record id="aa_restriction_none" model="account.analytic.account">
+        <field name="name">Restriction: بدون قيود</field>
+        <field name="plan_id" ref="ngo_accounting.plan_restriction"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="aa_restriction_with" model="account.analytic.account">
+        <field name="name">Restriction: بقيود</field>
+        <field name="plan_id" ref="ngo_accounting.plan_restriction"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="aa_restriction_endowment" model="account.analytic.account">
+        <field name="name">Restriction: وقف</field>
+        <field name="plan_id" ref="ngo_accounting.plan_restriction"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- Cost Center accounts -->
+    <record id="aa_cost_center_main" model="account.analytic.account">
+        <field name="name">Cost Center: رئيسي</field>
+        <field name="plan_id" ref="ngo_accounting.plan_cost_center"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+</odoo>

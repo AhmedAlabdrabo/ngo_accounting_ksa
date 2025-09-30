@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="0">
+    <!-- Analytic Plans to replace old analytic tags concept -->
+    <record id="plan_program" model="account.analytic.plan">
+        <field name="name">Program</field>
+    </record>
+    <record id="plan_project" model="account.analytic.plan">
+        <field name="name">Project</field>
+    </record>
+    <record id="plan_funding" model="account.analytic.plan">
+        <field name="name">Funding</field>
+    </record>
+    <record id="plan_restriction" model="account.analytic.plan">
+        <field name="name">Restriction</field>
+    </record>
+    <record id="plan_cost_center" model="account.analytic.plan">
+        <field name="name">Cost Center</field>
+    </record>
+</odoo>

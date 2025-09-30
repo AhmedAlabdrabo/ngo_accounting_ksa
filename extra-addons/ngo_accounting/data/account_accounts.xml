@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="0">
+    <!-- صافي الأصول -->
+    <record id="acc_net_assets_unrestricted" model="account.account">
+        <field name="name">Net Assets - Unrestricted</field>
+        <field name="code">310100</field>
+        <field name="account_type">equity</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="acc_net_assets_restricted" model="account.account">
+        <field name="name">Net Assets - Restricted</field>
+        <field name="code">310200</field>
+        <field name="account_type">equity</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="acc_net_assets_endowment" model="account.account">
+        <field name="name">Net Assets - Endowment</field>
+        <field name="code">310300</field>
+        <field name="account_type">equity</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- إيراد مؤجل مقيد -->
+    <record id="acc_deferred_revenue_restricted" model="account.account">
+        <field name="name">Deferred Revenue - Restricted</field>
+        <field name="code">210500</field>
+        <field name="account_type">liability_current</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- الإيرادات -->
+    <record id="acc_rev_donations_general" model="account.account">
+        <field name="name">Revenue - Donations (General)</field>
+        <field name="code">410101</field>
+        <field name="account_type">income</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="acc_rev_zakat" model="account.account">
+        <field name="name">Revenue - Zakat</field>
+        <field name="code">410201</field>
+        <field name="account_type">income</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="acc_rev_grants" model="account.account">
+        <field name="name">Revenue - Grants</field>
+        <field name="code">410301</field>
+        <field name="account_type">income</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="acc_rev_endowment" model="account.account">
+        <field name="name">Revenue - Endowment</field>
+        <field name="code">410401</field>
+        <field name="account_type">income</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <!-- مصروفات البرامج -->
+    <record id="acc_exp_program_general" model="account.account">
+        <field name="name">Program Expenses - General</field>
+        <field name="code">510100</field>
+        <field name="account_type">expense</field>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+</odoo>

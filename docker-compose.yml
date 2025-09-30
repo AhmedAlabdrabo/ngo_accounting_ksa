@@ -1,0 +1,37 @@
+services:
+  odoo-db:
+    image: postgres:15
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo"]
+      interval: 5s
+      retries: 20
+
+  odoo-app:
+    image: odoo:17
+    depends_on:
+      odoo-db:
+        condition: service_healthy
+    ports:
+      - "8070:8069"
+    environment:
+      - HOST=odoo-db
+      - PORT=5432
+      - USER=odoo
+      - PASSWORD=odoo
+      # اختياري عند تعدد القواعد
+      # - DB_FILTER=.^nonprofit.*$
+    volumes:
+      - odoo-data:/var/lib/odoo
+      - ./extra-addons:/mnt/extra-addons
+      - ./etc/odoo.conf:/etc/odoo/odoo.conf:ro
+    command: ["odoo", "--http-interface=0.0.0.0"]
+
+volumes:
+  db-data:
+  odoo-data:

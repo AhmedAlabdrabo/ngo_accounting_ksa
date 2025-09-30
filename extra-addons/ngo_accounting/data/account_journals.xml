@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="0">
+    <!-- دفتر تبرعات عام (قيود متنوعة) -->
+    <record id="journal_ngo_donations" model="account.journal">
+        <field name="name">Donations</field>
+        <field name="code">DON</field>
+        <field name="type">general</field>
+        <field name="company_id" ref="base.main_company"/>
+        <field name="show_on_dashboard" eval="True"/>
+    </record>
+</odoo>
